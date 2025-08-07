@@ -4,7 +4,7 @@ import {  Routes, Route } from 'react-router-dom';
 import Home from './pages/home/home.jsx';
 import Room from './pages/home/room.jsx';
 
-import './app.css';
+import './App.css';
 const App = () => {
   return (
       <Routes>
